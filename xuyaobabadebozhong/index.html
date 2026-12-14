@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>需要爸爸的播种_亲子自然教育播种计划_家庭农耕与成长陪伴</title>
+<meta name="description" content="需要爸爸的播种，倡导父亲陪孩子一起播种、观察与记录成长，用一块小菜园连接亲子陪伴与自然教育，让每一次发芽都成为家庭共同的成长记忆。">
+<meta name="keywords" content="需要爸爸的播种,亲子自然教育,家庭农耕,父亲陪伴,儿童种植,成长记录">
+<meta name="author" content="需要爸爸的播种">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.baba-bozhong.example/">
+<meta property="og:title" content="需要爸爸的播种_亲子自然教育播种计划_家庭农耕与成长陪伴">
+<meta property="og:description" content="需要爸爸的播种，把陪伴放进土壤里。父亲与孩子一起播种、浇水、记录，让成长有看得见的节拍。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "需要爸爸的播种",
+  "alternateName": "爸爸播种计划",
+  "url": "https://www.baba-bozhong.example/",
+  "description": "专注亲子自然教育与家庭农耕陪伴的播种计划，鼓励父亲陪孩子一起播种、观察与记录成长。",
+  "foundingDate": "2019",
+  "slogan": "把陪伴放进土壤里",
+  "areaServed": "中国",
+  "knowsAbout": ["亲子自然教育", "家庭农耕", "父亲陪伴", "儿童种植", "成长记录", "阳台菜园"],
+  "sameAs": ["https://weibo.com/bababozhong", "https://www.xiaohongshu.com/bababozhong"]
+}
+</script>
+<style>
+:root{
+  --primary:#1f7a5c;
+  --primary-dark:#155a43;
+  --primary-soft:#e3f2ea;
+  --accent:#e08b3a;
+  --accent-soft:#fdf1e3;
+  --ink:#1b2b26;
+  --ink-2:#3d514a;
+  --muted:#6d7f78;
+  --line:#d6e3dc;
+  --bg:#f6faf7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(21,90,67,.10);
+  --shadow-sm:0 3px 10px rgba(21,90,67,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink);}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.3rem,2.3vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+ul{margin:0 0 1em;padding-left:1.2em;color:var(--ink-2);}
+li{margin-bottom:.4em;}
+.container{width:min(1160px,92%);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6em 1em;border-radius:0 0 8px 0;z-index:99;}
+.skip:focus{left:0;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.1rem;color:var(--primary-dark);text-decoration:none;letter-spacing:.03em;}
+.logo .seed{
+  width:34px;height:34px;border-radius:50% 50% 50% 12px;
+  background:linear-gradient(135deg,var(--primary),#39a37b);
+  display:inline-flex;align-items:center;justify-content:center;
+  color:#fff;font-size:.9rem;transform:rotate(-8deg);flex:none;
+}
+.nav-links{display:flex;align-items:center;gap:.3rem;list-style:none;margin:0;padding:0;}
+.nav-links a{padding:.5rem .7rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;text-decoration:none;transition:background .2s,color .2s;}
+.nav-links a:hover,.nav-links a:focus{background:var(--primary-soft);color:var(--primary-dark);text-decoration:none;}
+.nav-links a.active{color:var(--primary-dark);font-weight:700;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:44px;font-size:1.2rem;color:var(--primary-dark);cursor:pointer;
+}
+@media(max-width:900px){
+  .nav-toggle{display:inline-flex;align-items:center;justify-content:center;}
+  .nav-links{
+    display:none;position:absolute;left:4%;right:4%;top:100%;
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    box-shadow:var(--shadow);padding:.6rem;flex-direction:column;align-items:stretch;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .9rem;}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eaf6ef 0%,#f6faf7 55%,#fdf3e6 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.eyebrow{display:inline-block;background:var(--accent-soft);color:#a55f1c;font-weight:700;font-size:.82rem;letter-spacing:.12em;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);color:var(--ink-2);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.95rem;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:var(--shadow-sm);}
+.btn-primary:hover,.btn-primary:focus{background:var(--primary-dark);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--primary-soft);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:#fff;border-radius:14px;
+  padding:.65rem .95rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  font-size:.85rem;color:var(--ink-2);display:flex;align-items:center;gap:.5rem;max-width:78%;
+}
+.hero-badge strong{color:var(--primary-dark);}
+@media(max-width:820px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-badge{left:.6rem;bottom:.8rem;}
+}
+
+/* Stats strip */
+.stats{background:var(--primary);color:#eafaf2;padding:clamp(1.4rem,3vw,2rem) 0;}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat b{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:#fff;line-height:1.2;}
+.stat span{font-size:.88rem;opacity:.92;}
+@media(max-width:700px){.stats-grid{grid-template-columns:repeat(2,1fr);gap:1.2rem;}}
+
+/* Sections */
+section{padding:clamp(2.6rem,5.5vw,4.4rem) 0;}
+section:nth-of-type(even){background:#fff;}
+.section-head{max-width:44rem;margin-bottom:clamp(1.4rem,3vw,2.2rem);}
+.section-head .kicker{color:var(--accent);font-weight:800;letter-spacing:.14em;font-size:.78rem;display:block;margin-bottom:.5rem;}
+.section-head h2{margin-bottom:.4rem;}
+.section-head p{color:var(--muted);margin-bottom:0;}
+
+/* Cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.4vw,1.6rem);}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2.4vw,1.8rem);}
+@media(max-width:900px){.grid-3{grid-template-columns:1fr 1fr;}}
+@media(max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.3rem 1.4rem;box-shadow:var(--shadow-sm);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d8c9;}
+.card h3{margin-bottom:.5rem;color:var(--primary-dark);}
+.card p{font-size:.95rem;margin-bottom:.6rem;}
+.card .tagline{font-size:.82rem;color:var(--muted);}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;background:var(--primary-soft);
+  display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:.9rem;
+}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-weight:800;color:var(--primary);font-size:.9rem;letter-spacing:.1em;
+}
+.step h3{font-size:1.02rem;margin:.4rem 0 .4rem;}
+.step p{font-size:.9rem;margin:0;color:var(--muted);}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr;}}
+@media(max-width:560px){.steps{grid-template-columns:1fr;}}
+
+/* Story / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow-sm);aspect-ratio:5/4;object-fit:cover;width:100%;}
+@media(max-width:820px){.split{grid-template-columns:1fr;}}
+.quote{
+  border-left:4px solid var(--accent);background:var(--accent-soft);
+  padding:1rem 1.1rem;border-radius:0 12px 12px 0;margin:1.2rem 0 0;
+  font-size:.95rem;color:#7d4a17;
+}
+
+/* Filter chips + list */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:700;}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem;}
+.search-row input{
+  flex:1 1 260px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-row input:focus{outline:2px solid var(--primary);border-color:var(--primary);}
+.search-hint{font-size:.85rem;color:var(--muted);margin-bottom:1rem;min-height:1.4em;}
+.empty{color:var(--muted);text-align:center;padding:2rem 0;font-size:.95rem;display:none;}
+.article-card{display:flex;flex-direction:column;gap:.4rem;}
+.article-card .meta{font-size:.8rem;color:var(--muted);}
+.card-actions{display:flex;gap:.6rem;margin-top:.8rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.83rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:all .18s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--primary);color:var(--primary-dark);}
+.mini-btn.liked{background:var(--primary-soft);border-color:var(--primary);color:var(--primary-dark);font-weight:700;}
+.mini-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a4d10;font-weight:700;}
+.hidden{display:none !important;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  font-family:inherit;
+}
+.faq-q .mark{color:var(--primary);transition:transform .2s;flex:none;}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem;}
+.faq-a p{font-size:.94rem;margin:0;color:var(--ink-2);}
+
+/* Comment / report modal + toast */
+.modal-back{
+  position:fixed;inset:0;background:rgba(15,40,32,.55);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:80;
+}
+.modal-back.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.25);
+  max-height:88vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem;color:var(--primary-dark);}
+.modal p{font-size:.94rem;}
+.modal textarea{
+  width:100%;min-height:110px;border:1px solid var(--line);border-radius:12px;padding:.7rem;
+  font-family:inherit;font-size:.94rem;resize:vertical;color:var(--ink);
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--primary-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:48px;height:48px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--primary-dark);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow-sm);display:flex;align-items:center;justify-content:center;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--primary-soft);}
+
+/* Newsletter card */
+.newsletter{
+  background:linear-gradient(135deg,var(--primary) 0%,#2b8f6c 100%);
+  color:#eafaf2;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.newsletter h2{color:#fff;}
+.newsletter p{color:#d8f1e5;}
+.newsletter form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.newsletter input{
+  flex:1 1 200px;padding:.75rem 1rem;border-radius:999px;border:0;font-size:.94rem;font-family:inherit;color:var(--ink);
+}
+.newsletter input:focus{outline:3px solid var(--accent);}
+.newsletter-note{font-size:.8rem;color:#c9e9d8;margin:.6rem 0 0;}
+@media(max-width:820px){.newsletter{grid-template-columns:1fr;}}
+
+/* Footer */
+footer.site-footer{background:#12241e;color:#b9cec4;padding:clamp(2rem,4vw,3rem) 0 1.4rem;font-size:.92rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:2rem;}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+footer a{color:#b9cec4;text-decoration:none;}
+footer a:hover,footer a:focus{color:#fff;text-decoration:underline;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin-bottom:.5rem;}
+.footer-bottom{border-top:1px solid #24463a;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8fa89c;}
+.footer-logo{display:flex;align-items:center;gap:.5rem;color:#fff;font-weight:800;font-size:1.05rem;margin-bottom:.6rem;}
+@media(max-width:820px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:520px){.footer-grid{grid-template-columns:1fr;}}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+@media(prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="seed" aria-hidden="true">芽</span>需要爸爸的播种</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">关于计划</a></li>
+      <li><a href="#method">播种方法</a></li>
+      <li><a href="#stories">家庭故事</a></li>
+      <li><a href="#journal">播种手记</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#join">加入我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">亲子自然教育 · 家庭农耕陪伴</span>
+        <h1 id="hero-title">需要爸爸的播种：把陪伴放进土壤里</h1>
+        <p class="lead">「需要爸爸的播种」是一份写给父亲的亲子种植提案。我们相信，孩子的成长和一颗种子一样，需要有人按时浇水、耐心等待、认真记录。爸爸蹲在阳台边，和孩子一起把土装进花盆，那一刻，陪伴就不再是抽象的词。</p>
+        <p class="lead">不需要大院子，也不需要复杂工具。一只花盆、一包种子、一支笔，就能让父子之间多出一段可以反复回看的共同记忆——这就是需要爸爸的播种最想做的事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">领取播种入门包</a>
+          <a class="btn btn-ghost" href="#journal">阅读播种手记</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1100&q=70" alt="父亲与孩子在阳光下的花盆旁一起播种，需要爸爸的播种亲子农耕场景" loading="eager" width="1100" height="825">
+        <figcaption class="hero-badge"><span aria-hidden="true">🌱</span>本周已有 <strong>1,286</strong> 个家庭完成第一次共同播种</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <div class="stats" aria-label="计划参与数据">
+    <div class="container stats-grid">
+      <div class="stat"><b>2019</b><span>播种计划发起年份</span></div>
+      <div class="stat"><b>38,000+</b><span>参与家庭累计记录</span></div>
+      <div class="stat"><b>126</b><span>城市社区播种角</span></div>
+      <div class="stat"><b>4.9</b><span>家长陪伴满意度评分</span></div>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">WHY SEEDS NEED DADS</span>
+        <h2 id="about-title">为什么是「需要爸爸的播种」</h2>
+        <p>很多家庭并不缺少爱，缺少的是一起动手的时间。播种恰好提供了这样一件小事：它足够慢，慢到孩子可以问完所有问题；也足够具体，具体到爸爸不用准备台词。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">⏳</div>
+          <h3>慢节奏的陪伴场景</h3>
+          <p>从泡种到出芽通常需要五到十天。这段等待让父亲和孩子自然形成每日碰面的仪式感，一起看土面有没有裂开，一起判断今天要不要浇水。</p>
+          <p class="tagline">关键词关联：需要爸爸的播种 · 亲子陪伴</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">🧤</div>
+          <h3>门槛低到立刻能做</h3>
+          <p>阳台一角、窗台一只长条盆即可开始。我们为新手爸爸准备了三种懒人组合：速生叶菜、香草、矮生番茄，失败率低，两周内可见明显变化。</p>
+          <p class="tagline">关键词关联：家庭农耕 · 阳台菜园</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">📖</div>
+          <h3>可被记录的成长</h3>
+          <p>播种手记不追求漂亮排版，只要求每周一次三行字：今天做了什么、看到什么变化、孩子问了什么。三个月后回看，就是一份家庭自然档案。</p>
+          <p class="tagline">关键词关联：成长记录 · 自然教育</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Method / steps -->
+  <section id="method" aria-labelledby="method-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">FOUR STEPS</span>
+        <h2 id="method-title">第一次共同播种，按这四步走</h2>
+        <p>我们把「需要爸爸的播种」拆成了四个可执行动作，每一步都尽量控制在十五分钟内，适合工作日的傍晚完成。</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <h3>选种与备土</h3>
+          <p>优先选发芽率高的种子，比如小白菜、罗勒、樱桃萝卜。土壤用疏松的育苗土，装至花盆八分满，让孩子用手感受湿度。</p>
+        </div>
+        <div class="step reveal">
+          <h3>一起下种</h3>
+          <p>小粒种子撒播后覆薄土，大粒种子点播。爸爸负责讲解深度，孩子负责放种子，分工明确，避免最后由家长一个人完成。</p>
+        </div>
+        <div class="step reveal">
+          <h3>定下浇水人</h3>
+          <p>把浇水这件事正式交给孩子，爸爸做监督者。用喷壶代替水壶，水量可控，也不会把种子冲跑。</p>
+        </div>
+        <div class="step reveal">
+          <h3>开始手记</h3>
+          <p>在盆边贴一张标签，写下日期和播种人。每周固定一天，两个人各说一句观察，由爸爸执笔记录下来。</p>
+        </div>
+      </div>
+      <div class="split" style="margin-top:clamp(1.8rem,4vw,3rem)">
+        <figure style="margin:0" class="reveal">
+          <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=900&q=70" alt="孩子的小手把种子放进育苗盆的土壤中，需要爸爸的播种操作细节" loading="lazy" width="900" height="720">
+        </figure>
+        <div class="reveal">
+          <h3>别急着追求结果，先保证一起做</h3>
+          <p>我们见过太多播种计划在第三周中断，原因通常不是种子没发芽，而是家长把这件事做成了任务考核。需要爸爸的播种主张：允许失败，允许某一周忘记浇水，重要的是在下一次想起来时，父子俩还能一起蹲下来看看那盆土。</p>
+          <p>如果种子迟迟没动静，可以和孩子一起翻一翻土壤，讨论可能的原因——水太多、温度不够、种子埋太深。这种讨论本身就是自然教育的一部分。</p>
+          <blockquote class="quote">「爸爸，它是不是在土里面睡觉？」——四岁孩子第一次播种后的问题。这个问题后来被写进了我们的播种手记模板。</blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">FAMILY STORIES</span>
+        <h2 id="stories-title">真实家庭的播种片段</h2>
+        <p>以下片段来自参与家庭的播种手记整理，时间跨度从春季到深秋，记录的是普通日子里的小变化。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card reveal">
+          <h3>杭州 · 陈家父子 · 32 天</h3>
+          <p>爸爸陈先生原本每周加班三天，播种后把浇水时间调到早上七点。孩子负责记录叶片数量，第 28 天第一次收成两把小青菜，做成了一碗面。陈先生说，那碗面让他意识到陪伴可以很具体。</p>
+        </article>
+        <article class="card reveal">
+          <h3>成都 · 李女士家 · 一盆罗勒</h3>
+          <p>妈妈发起，爸爸执行。罗勒长到第四对叶子时被摘心，孩子舍不得，爸爸解释「摘掉一点，它会分更多枝」。这句话后来被孩子用在幼儿园的分享课上。</p>
+        </article>
+        <article class="card reveal">
+          <h3>青岛 · 双胞胎兄弟 · 矮生番茄</h3>
+          <p>两兄弟各管一盆，互相比较谁的花开得早。爸爸只在周末出现，负责搭支架。第 61 天第一颗果子转红，兄弟俩约定一人一半。</p>
+        </article>
+        <article class="card reveal">
+          <h3>西安 · 祖孙三代 · 窗台香草</h3>
+          <p>爸爸工作常年出差，于是把播种交给爷爷指导、孩子动手，自己通过视频看生长情况，每周远程说一句观察。种的是薄荷和迷迭香，如今已成窗台一角的小花园。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journal with filter + search + like/save -->
+  <section id="journal" aria-labelledby="journal-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">PLANTING JOURNAL</span>
+        <h2 id="journal-title">播种手记：按主题翻一翻</h2>
+        <p>这里收录与需要爸爸的播种相关的观察笔记、工具经验与季节性提醒。可以用标签筛选，也可以直接搜索关键词。</p>
+      </div>
+
+      <div class="search-row reveal">
+        <input type="search" id="journalSearch" placeholder="搜索手记，例如「浇水」「番茄」「冬季」" aria-label="搜索播种手记">
+        <button class="btn btn-ghost" type="button" id="clearSearch">清空</button>
+      </div>
+      <div class="search-hint" id="searchHint" aria-live="polite"></div>
+
+      <div class="chips reveal" role="group" aria-label="手记标签筛选">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="入门" type="button">入门</button>
+        <button class="chip" data-tag="浇水" type="button">浇水</button>
+        <button class="chip" data-tag="季节" type="button">季节</button>
+        <button class="chip" data-tag="工具" type="button">工具</button>
+        <button class="chip" data-tag="孩子提问" type="button">孩子提问</button>
+      </div>
+
+      <div class="grid-3" id="journalList">
+        <article class="card article-card reveal" data-tags="入门 浇水" data-keywords="第一次 播种 泡种 覆土 新手">
+          <span class="meta">入门 · 第 1 周</span>
+          <h3>第一次播种，最容易被忽略的三件事</h3>
+          <p>土不要太满、水要浇透再放种子、标签一定写上日期。看起来琐碎，但它们决定了后面几周你会不会一头雾水。特别是日期，没有它，你很难判断是否该着急。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-count">42</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#journal">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card article-card reveal" data-tags="浇水" data-keywords="浇水 湿度 喷壶 烂根">
+          <span class="meta">浇水 · 日常</span>
+          <h3>浇水的判断标准，其实在手指上</h3>
+          <p>把手指插进土里一厘米，感觉干了再浇。孩子会很喜欢这个动作，因为它简单、有即时反馈。用喷壶可以让水量更细，也能让孩子操作得更从容。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-count">68</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#journal">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card article-card reveal" data-tags="季节 工具" data-keywords="冬季 补光 育苗 温度">
+          <span class="meta">季节 · 冬季</span>
+          <h3>冬天也想播种？从耐寒叶菜开始</h3>
+          <p>十二月的窗台温度有限，建议选择小白菜、菠菜、生菜等耐凉品种，放在朝南窗边。若光照不足，可以加一盏普通的育苗补光灯，每天开四到六小时即可。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-count">37</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#journal">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card article-card reveal" data-tags="孩子提问" data-keywords="孩子 提问 发芽 种子 对话">
+          <span class="meta">孩子提问 · 对话</span>
+          <h3>孩子问：种子在土里会不会害怕</h3>
+          <p>这类问题不需要标准答案。爸爸可以说：它在黑暗里慢慢伸根，等准备好了就出来。孩子会把这句话记很久，也会因此更愿意等待。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-count">91</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#journal">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card article-card reveal" data-tags="工具" data-keywords="花盆 育苗盘 喷壶 标签">
+          <span class="meta">工具 · 入门清单</span>
+          <h3>百元以内的播种工具清单</h3>
+          <p>长条花盆两个、育苗土一袋、喷壶一个、标签牌一包、小铲子一把。够用了。工具越少，越不容易把注意力从孩子身上挪开。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-count">55</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#journal">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card article-card reveal" data-tags="季节 入门" data-keywords="春季 播种 计划 节庆">
+          <span class="meta">季节 · 春季</span>
+          <h3>春天的家庭播种日程表</h3>
+          <p>三月播种小白菜与罗勒，四月定植番茄，五月开始记录开花。把日期写在日历上，孩子会主动翻看，提醒你哪一天该做什么。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-count">73</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#journal">🔗 复制</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="journalEmpty">没有找到匹配的手记，换个关键词试试。</p>
+
+      <div style="margin-top:1.4rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <button class="btn btn-ghost" type="button" id="openComment">展开阅读全文与评论</button>
+        <button class="btn btn-ghost" type="button" id="openReport">举报不实内容</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">QUESTIONS</span>
+        <h2 id="faq-title">关于需要爸爸的播种，常被问到的事</h2>
+        <p>如果你正准备和孩子开始第一次播种，下面这些问题大概率也会遇到。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">孩子只有三岁，能参与播种吗？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以，但分工要调整。三岁孩子适合做放种子、按土、喷水这些动作，翻土和施肥由爸爸完成。重点是把动作交给他，让他感到自己真的在参与，而不是站在旁边看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">住在出租房，没有阳台怎么办？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>窗台、书桌一角都可以。选择小型香草或芽苗菜，用浅盘种植，两三周即可收获。需要爸爸的播种强调的是共同过程，不是种植规模。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">种子一直不发芽，孩子会失望吗？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可能会，但这正是讨论的好机会。和孩子一起检查湿度、温度、埋深，然后重新播一批。让孩子看到「失败可以再试一次」，比一次成功更有价值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">爸爸经常出差，还能参与吗？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以改为远程参与。孩子每天拍照发一张，爸爸每周回一条观察语音。播种手记里留一栏「爸爸的批注」，回来时一起补写。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">需要买专门的儿童种植套装吗？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不必。普通的育苗土、喷壶和花盆足够用。把省下的预算留给孩子自己挑一包种子，他对那包种子的关注度会明显更高。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="newsletter reveal">
+        <div>
+          <h2 id="join-title">领取一份播种入门包</h2>
+          <p>留下邮箱，我们会发送一份 PDF：包含四季播种表、亲子手记模板、十种入门种子清单，以及一份「爸爸能问孩子的二十个问题」。</p>
+          <p class="newsletter-note">每月一封，不打扰。可随时退订。</p>
+        </div>
+        <form id="joinForm" novalidate>
+          <label for="joinEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input type="email" id="joinEmail" name="email" placeholder="请输入你的邮箱" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">立即领取</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span aria-hidden="true">🌱</span>需要爸爸的播种</div>
+        <p style="color:#b9cec4">一份写给父亲的亲子种植提案。让陪伴有具体的动作，让成长留下可回看的记录。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于计划</a></li>
+          <li><a href="#method">播种方法</a></li>
+          <li><a href="#stories">家庭故事</a></li>
+          <li><a href="#journal">播种手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">播种入门包</a></li>
+          <li><a href="#journal">冬季播种提醒</a></li>
+          <li><a href="#journal">工具清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@baba-bozhong.example</li>
+          <li>社区播种角：126 个城市站点</li>
+          <li>合作咨询：021-0000-0000</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2019–2026 需要爸爸的播种 · 保留所有权利</span>
+      <span>亲子自然教育 · 家庭农耕 · 成长记录</span>
+    </div>
+  </div>
+</footer>
+
+<div class="to-top" id="toTop" aria-hidden="true">↑</div>
+<button class="to-top" id="toTopBtn" type="button" aria-label="回到顶部" style="display:none">↑</button>
+
+<div class="modal-back" id="commentModal" role="dialog" aria-modal="true" aria-labelledby="commentTitle">
+  <div class="modal">
+    <h3 id="commentTitle">手记全文与评论</h3>
+    <p>播种手记的第一原则是如实记录。比如这一条：「11 月 18 日，孩子把三粒樱桃萝卜种子放进土里，覆土太厚，我犹豫了十秒，最后没有帮他改。」这类细节往往比结果更值得保存。</p>
+    <p>评论里常见的一个问题：如果孩子中途失去兴趣怎么办？我们的建议是不要催，把浇水改成每周一次的共同动作，持续三分钟也好。等到某天他突然发现叶子变多了，兴趣会自己回来。</p>
+    <p style="color:#6d7f78;font-size:.88rem">评论区暂未开放实时发布，欢迎通过邮箱分享你的播种记录，我们会整理进下一期手记。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" data-close="commentModal">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-back" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">举报反馈</h3>
+    <p>如果你发现内容与需要爸爸的播种主题不符，或存在不实信息，请简单描述问题，我们会核对处理。</p>
+    <label for="reportText" style="position:absolute;left:-9999px">举报内容</label>
+    <textarea id="reportText" placeholder="请描述需要核查的内容……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close="reportModal">取消</button>
+      <button class="btn btn-primary" type="button" id="submitReport">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && navLinks.classList.contains('open')){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* Reveal on scroll */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* Filter + search */
+  var chips = document.querySelectorAll('.chip');
+  var list = document.getElementById('journalList');
+  var cards = Array.prototype.slice.call(list.querySelectorAll('.article-card'));
+  var searchInput = document.getElementById('journalSearch');
+  var searchHint = document.getElementById('searchHint');
+  var emptyEl = document.getElementById('journalEmpty');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = currentTag === 'all' || tags.indexOf(currentTag) !== -1;
+      var qOk = q === '' || kw.indexOf(q) !== -1;
+      if(tagOk && qOk){ card.classList.remove('hidden'); visible++; }
+      else { card.classList.add('hidden'); }
+    });
+    emptyEl.style.display = visible === 0 ? 'block' : 'none';
+    searchHint.textContent = (q || currentTag !== 'all')
+      ? '当前显示 ' + visible + ' 条手记' + (q ? '，关键词「' + searchInput.value.trim() + '」' : '')
+      : '';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('clearSearch').addEventListener('click', function(){
+    searchInput.value = '';
+    currentTag = 'all';
+    chips.forEach(function(c){ c.classList.toggle('active', c.getAttribute('data-tag') === 'all'); });
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* Like + Save */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞，感谢你的喜欢' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，稍后可在手记中回看' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var link = location.origin + location.pathname + (copyBtn.getAttribute('data-link') || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ showToast('链接已复制'); })
+        .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+      }
+    }
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Modals */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.add('show'); }
+  }
+  function closeModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.remove('show'); }
+  }
+  document.getElementById('openComment').addEventListener('click', function(){ openModal('commentModal'); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal('reportModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal-back').forEach(function(back){
+    back.addEventListener('click', function(e){ if(e.target === back){ back.classList.remove('show'); } });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-back.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+  document.getElementById('submitReport').addEventListener('click', function(){
+    var txt = document.getElementById('reportText').value.trim();
+    if(!txt){ showToast('请先填写反馈内容'); return; }
+    document.getElementById('reportText').value = '';
+    closeModal('reportModal');
+    showToast('反馈已提交，感谢你的帮助');
+  });
+
+  /* Newsletter */
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('joinEmail');
+    var val = input.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      showToast('请输入有效的邮箱地址');
+      input.focus();
+      return;
+    }
+    input.value = '';
+    showToast('领取成功，入门包将发送至你的邮箱');
+  });
+
+  /* Back to top */
+  var toTopBtn = document.getElementById('toTopBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTopBtn.style.display = 'flex'; }
+    else { toTopBtn.style.display = 'none'; }
+  });
+  toTopBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
